@@ -80,18 +80,18 @@
 # import pandas as pd
 
 
-# df = pd.DataFrame({
-#     'Name': ['A', 'B', 'C', 'D', 'E', 'F'],
-#     'Department': ['IT', 'IT', 'IT', 'HR', 'HR', 'HR'],
-#     'Salary': [30000, 50000, 40000, 25000, 45000, 35000]
-# })
+df = pd.DataFrame({
+    'Name': ['A', 'B', 'C', 'D', 'E', 'F'],
+    'Department': ['IT', 'IT', 'IT', 'HR', 'HR', 'HR'],
+    'Salary': [30000, 50000, 40000, 25000, 45000, 35000]
+})
 
-# result = df.sort_values(
-#     'Salary',
-#     ascending=False
-#     ).groupby('Department').head(2)
+result = df.sort_values(
+    'Salary',
+    ascending=False
+    ).groupby('Department').head(2)
 
-# print(result)
+print(result)
 
 # customers who purchased more than twice
 
