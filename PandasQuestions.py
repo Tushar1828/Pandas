@@ -188,16 +188,35 @@
 
 # the second-highest salary from an employee DataFrame.
 
+# import pandas as pd
+
+# df = pd.DataFrame({
+#     'Name': ['Amit', 'Rahul', 'Priya', 'Tushar'],
+#     'Salary': [30000, 50000, 70000, 60000]
+# })
+
+# result = df['Salary'].drop_duplicates().nlargest(2).iloc[-1]
+# print(result)
+
+# avg = df['Salary'].mean()
+# result = df[df['Salary'] > avg]
+# print(result)
+
 import pandas as pd
 
-df = pd.DataFrame({
-    'Name': ['Amit', 'Rahul', 'Priya', 'Tushar'],
-    'Salary': [30000, 50000, 70000, 60000]
-})
+data = {
+    'Employee': ['Amit', 'Rahul', 'Priya', 'Amit', 'Neha',
+                 'Rahul', 'Priya', 'Neha'],
+    'Department': ['IT', 'HR', 'IT', 'IT', 'Sales',
+                   'HR', 'IT', 'Sales'],
+    'Salary': [50000, 35000, 60000, 50000, 40000,
+               38000, 65000, 45000],
+    'Age': [25, 30, 28, 25, 24, 31, 28, 24],
+    'Experience': [2, 5, 4, 2, 1, 6, 5, 2]
+}
 
-result = df['Salary'].drop_duplicates().nlargest(2).iloc[-1]
-print(result)
+df = pd.DataFrame(data)
 
-avg = df['Salary'].mean()
-result = df[df['Salary'] > avg]
+result = df.groupby('Department')['Salary'].mean()
+
 print(result)
