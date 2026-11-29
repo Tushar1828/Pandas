@@ -217,6 +217,9 @@ data = {
 
 df = pd.DataFrame(data)
 
-result = df.groupby('Department')['Salary'].mean()
+# result = df.groupby('Department')['Salary'].mean()
+
+# print(result)
+result = df[df['Salary'] > 45000]
 
 print(result)
