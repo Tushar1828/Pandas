@@ -7,3 +7,10 @@ df_cutomer = pd.DataFrame({
      'Name': ['Ramesh','Suresh','kalpesh']
 
 })
+
+#order dataframe
+df_orders = pd.DataFrame({
+    'customerID':[1,2,4],
+    'OrderAmount':[250,350,450]
+})
+    
