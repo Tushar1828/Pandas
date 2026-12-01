@@ -10,12 +10,16 @@ axis = 0
 import pandas as pd
 
 #region1
-df_Region = pd.DataFrame({
+df_Region1 = pd.DataFrame({
     'CustomerID':[1,2],
     'Name':['Gopal','Raju']
 })
 # region2
-df_Region = pd.DataFrame({
+df_Region2 = pd.DataFrame({
     'CustomerID':[3,4],
     'Name':['Golu','Molu']
 })
+
+#concatenate vertically
+df_concat = pd.concat([df_Region1, df_Region2], ignore_index=True)
+print(df_concat)
