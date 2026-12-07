@@ -224,6 +224,9 @@ data = {
 
 # print(result)
 
-result = df.loc[df.groupby('Department')['Salary'].idxmax()]
+# result = df.loc[df.groupby('Department')['Salary'].idxmax()]
 
-print(result[['Employee', 'Department', 'Salary']])
+# print(result[['Employee', 'Department', 'Salary']])
+result = df[df.duplicated()]
+
+print(result)
