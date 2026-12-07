@@ -215,11 +215,15 @@ data = {
     'Experience': [2, 5, 4, 2, 1, 6, 5, 2]
 }
 
-df = pd.DataFrame(data)
+# df = pd.DataFrame(data)
 
-# result = df.groupby('Department')['Salary'].mean()
+# # result = df.groupby('Department')['Salary'].mean()
+
+# # print(result)
+# result = df[df['Salary'] > 45000]
 
 # print(result)
-result = df[df['Salary'] > 45000]
 
-print(result)
+result = df.loc[df.groupby('Department')['Salary'].idxmax()]
+
+print(result[['Employee', 'Department', 'Salary']])
