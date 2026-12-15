@@ -9,8 +9,12 @@
 
 # filter() to get even numbers
 
-arr = [10, 15, 20, 25, 30, 35]
+# arr = [10, 15, 20, 25, 30, 35]
 
-result = list(filter(lambda x: x % 2 == 0, arr))
+# result = list(filter(lambda x: x % 2 == 0, arr))
 
-print(result)
+# print(result)
+
+# Convert all names into uppercase using map()
+
+names = ["amit", "rahul", "neha"]
