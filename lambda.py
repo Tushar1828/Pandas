@@ -17,7 +17,11 @@
 
 # Convert all names into uppercase using map()
 
-names = ["amit", "rahul", "neha"]
-result = list(map(lambda x: x.upper(), names))
+# names = ["amit", "rahul", "neha"]
+# result = list(map(lambda x: x.upper(), names))
 
-print(result)
+# print(result)
+
+# Filter numbers greater than 50
+
+arr = [10, 60, 30, 80, 90, 20]
