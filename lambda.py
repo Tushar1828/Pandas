@@ -18,3 +18,6 @@
 # Convert all names into uppercase using map()
 
 names = ["amit", "rahul", "neha"]
+result = list(map(lambda x: x.upper(), names))
+
+print(result)
