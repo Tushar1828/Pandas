@@ -25,3 +25,6 @@
 # Filter numbers greater than 50
 
 arr = [10, 60, 30, 80, 90, 20]
+result = list(filter(lambda x: x > 50, arr))
+
+print(result)
