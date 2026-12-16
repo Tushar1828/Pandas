@@ -24,7 +24,12 @@
 
 # Filter numbers greater than 50
 
-arr = [10, 60, 30, 80, 90, 20]
-result = list(filter(lambda x: x > 50, arr))
+# arr = [10, 60, 30, 80, 90, 20]
+# result = list(filter(lambda x: x > 50, arr))
 
-print(result)
+# print(result)
+
+# the maximum number using reduce()
+from functools import reduce
+
+arr = [10, 50, 20, 90, 30]
