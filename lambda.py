@@ -30,10 +30,13 @@
 # print(result)
 
 # the maximum number using reduce()
-from functools import reduce
+# from functools import reduce
 
-arr = [10, 50, 20, 90, 30]
+# arr = [10, 50, 20, 90, 30]
 
-result = reduce(lambda a, b: a if a > b else b, arr)
+# result = reduce(lambda a, b: a if a > b else b, arr)
 
-print(result)
+# print(result)
+
+# the sum of two numbers using lambda
+add = lambda a,b: a + b
