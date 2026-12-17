@@ -40,3 +40,4 @@
 
 # the sum of two numbers using lambda
 add = lambda a,b: a + b
+print(add(1099, 2099))
