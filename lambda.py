@@ -39,5 +39,8 @@
 # print(result)
 
 # the sum of two numbers using lambda
-add = lambda a,b: a + b
-print(add(1099, 2099))
+# add = lambda a,b: a + b
+# print(add(1099, 2099))
+
+# Filter names starting with A
+names = ["Amit", "Rahul", "Ankit", "Neha", "Arjun"]
