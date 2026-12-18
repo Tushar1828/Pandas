@@ -44,3 +44,6 @@
 
 # Filter names starting with A
 names = ["Amit", "Rahul", "Ankit", "Neha", "Arjun"]
+result = list(filter(lambda x: x.startswith("A"), names))
+
+print(result)
