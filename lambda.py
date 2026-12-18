@@ -43,7 +43,16 @@
 # print(add(1099, 2099))
 
 # Filter names starting with A
-names = ["Amit", "Rahul", "Ankit", "Neha", "Arjun"]
-result = list(filter(lambda x: x.startswith("A"), names))
+# names = ["Amit", "Rahul", "Ankit", "Neha", "Arjun"]
+# result = list(filter(lambda x: x.startswith("A"), names))
+
+# print(result)
+
+# names = ["Amit", "Rahul", "Ankit", "Neha", "Arjun"]
+# result = list(filter(lambda x: x.startswith("A"), names))
+
+# print(result)
+names = ["Tushar", "Rahul", "Tanush", "Neha", "Arjun"]
+result = list(filter(lambda x: x.startswith("T"), names))
 
 print(result)
