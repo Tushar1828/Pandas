@@ -59,3 +59,6 @@
 
 # word lengths using map()
 words = ["Python", "Java", "C++", "Django"]
+result = list(map(lambda x: len(x), words))
+
+print(result)
