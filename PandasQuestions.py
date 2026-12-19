@@ -116,29 +116,29 @@ print(result)
 
 # employees with salaries above the company average
 
-# import pandas as pd
+import pandas as pd
 
-# df = pd.DataFrame(
-#     {
-#     'Name': ['Amit', 'Rahul', 'Priya', 'Tushar'],
-#     'Salary': [30000, 50000, 40000, 70000]
-# })
+df = pd.DataFrame(
+    {
+    'Name': ['Amit', 'Rahul', 'Priya', 'Tushar'],
+    'Salary': [30000, 50000, 40000, 70000]
+})
 
-# avg = df['Salary'].mean()
+avg = df['Salary'].mean()
 
-# result = df[df['Salary'] > avg]
+result = df[df['Salary'] > avg]
 
-# print(result)
+print(result)
 
 # customers who made exactly 2 purchases.
 
-# import pandas as pd
+import pandas as pd
 
-# df = pd.DataFrame({
-#     'Customer': ['A', 'B', 'A', 'C', 'B', 'A']
-# })
+df = pd.DataFrame({
+    'Customer': ['A', 'B', 'A', 'C', 'B', 'A']
+})
 
-# counts = df['Customer'].value_counts()
+counts = df['Customer'].value_counts()
 
 # print(counts[counts == 2])
 
