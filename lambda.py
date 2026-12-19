@@ -52,7 +52,10 @@
 # result = list(filter(lambda x: x.startswith("A"), names))
 
 # print(result)
-names = ["Tushar", "Rahul", "Tanush", "Neha", "Arjun"]
-result = list(filter(lambda x: x.startswith("T"), names))
+# names = ["Tushar", "Rahul", "Tanush", "Neha", "Arjun"]
+# result = list(filter(lambda x: x.startswith("T"), names))
 
-print(result)
+# print(result)
+
+# word lengths using map()
+words = ["Python", "Java", "C++", "Django"]
