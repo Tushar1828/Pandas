@@ -68,6 +68,6 @@
 from functools import reduce
 
 marks = [80, 75, 90, 85]
-total = reduce(lambda a, b: a + b, marks)
+total = reduce(lambda a, b: a - b, marks)
 
 print(total)
