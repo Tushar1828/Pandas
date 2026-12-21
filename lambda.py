@@ -58,7 +58,13 @@
 # print(result)
 
 # word lengths using map()
-words = ["Python", "Java", "C++", "Django"]
-result = list(map(lambda x: len(x), words))
+# words = ["Python", "Java", "C++", "Django"]
+# result = list(map(lambda x: len(x), words))
 
-print(result)
+# print(result)
+
+# total marks using reduce()
+
+from functools import reduce
+
+marks = [80, 75, 90, 85]
