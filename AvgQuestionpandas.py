@@ -1,0 +1,18 @@
+import pandas as pd
+
+data = {
+    'Name': ['Amit', 'Rohit', 'Priya', 'Neha', 'Rahul',
+             'Sneha', 'Karan', 'Anjali'],
+    'Department': ['IT', 'HR', 'IT', 'Finance', 'HR',
+                   'IT', 'Finance', 'IT'],
+    'Salary': [45000, 35000, 60000, 50000, 40000,
+               70000, 55000, 65000],
+    'Experience': [2, 3, 5, 4, 2, 7, 6, 5],
+    'City': ['Delhi', 'Mumbai', 'Delhi', 'Pune',
+             'Mumbai', 'Delhi', 'Pune', 'Delhi']
+}
+df = pd.DataFrame(data)
+
+print(df)
+
+# average salary department-wise.
