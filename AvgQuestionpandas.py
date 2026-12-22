@@ -16,5 +16,8 @@ df = pd.DataFrame(data)
 print(df)
 
 # average salary department-wise.
-result = df.groupby('Department')['Salary'].mean()
-print(result)
+# result = df.groupby('Department')['Salary'].mean()
+# print(result)
+
+# employees in each department.
+result = df['Department'].value_counts()
