@@ -17,3 +17,4 @@ print(df)
 
 # average salary department-wise.
 result = df.groupby('Department')['Salary'].mean()
+print(result)
