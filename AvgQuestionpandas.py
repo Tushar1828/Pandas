@@ -21,3 +21,4 @@ print(df)
 
 # employees in each department.
 result = df['Department'].value_counts()
+print(result)
