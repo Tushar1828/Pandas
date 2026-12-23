@@ -20,5 +20,11 @@ print(df)
 # print(result)
 
 # employees in each department.
-result = df['Department'].value_counts()
-print(result)
+# result = df['Department'].value_counts()
+# print(result)
+
+
+# new column called Bonus (10% of salary).
+df['Bonus'] = df['Salary'] * 0.10
+
+print(df)
