@@ -33,3 +33,5 @@ result = df[
     (df['Experience'] > 3) &
     (df['Salary'] > 45000)
 ]
+
+print(result)
