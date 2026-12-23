@@ -25,6 +25,11 @@ print(df)
 
 
 # new column called Bonus (10% of salary).
-df['Bonus'] = df['Salary'] * 0.10
+# df['Bonus'] = df['Salary'] * 0.10
 
-print(df)
+# print(df)
+
+result = df[
+    (df['Experience'] > 3) &
+    (df['Salary'] > 45000)
+]
