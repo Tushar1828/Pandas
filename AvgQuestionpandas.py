@@ -29,9 +29,13 @@ print(df)
 
 # print(df)
 
-result = df[
-    (df['Experience'] > 3) &
-    (df['Salary'] > 45000)
-]
+# result = df[
+#     (df['Experience'] > 3) &
+#     (df['Salary'] > 45000)
+# ]
 
-print(result)
+# print(result)
+
+# employees whose salary is above the company's average salary.
+avg = df['Salary'].mean()
+result = df[df['Salary'] > avg]
