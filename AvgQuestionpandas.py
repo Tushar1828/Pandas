@@ -39,3 +39,4 @@ print(df)
 # employees whose salary is above the company's average salary.
 avg = df['Salary'].mean()
 result = df[df['Salary'] > avg]
+print(result)
