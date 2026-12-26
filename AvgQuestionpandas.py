@@ -37,6 +37,10 @@ print(df)
 # print(result)
 
 # employees whose salary is above the company's average salary.
-avg = df['Salary'].mean()
-result = df[df['Salary'] > avg]
+# avg = df['Salary'].mean()
+# result = df[df['Salary'] > avg]
+# print(result)
+
+# the total salary paid by each department.
+result = df.groupby('Department')['Salary'].sum()
 print(result)
