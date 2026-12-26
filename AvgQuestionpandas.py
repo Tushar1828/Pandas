@@ -42,5 +42,9 @@ print(df)
 # print(result)
 
 # the total salary paid by each department.
-result = df.groupby('Department')['Salary'].sum()
-print(result)
+# result = df.groupby('Department')['Salary'].sum()
+# print(result)
+
+# average salary department-wise.
+
+result = df.groupby('Department')['Salary'].mean()
